@@ -1,0 +1,7 @@
+{
+  "owner_id": "seu id",
+  "type": "Vendas",
+  "version": "6.0.2",
+  "token": "token do seu bot",
+  "permissions": ["seu id"]
+}
